@@ -135,6 +135,7 @@ generated: true
 | ID | 标题 | 状态 | 作者 | 领域 | 更新日期 |
 |---|---|---|---|---|---|
 | [D-20261120-1701-swarmchat-auto-reply](proposals/D-20261120-1701-swarmchat-auto-reply/design.md) | SwarmChat 群成员自动判断是否回复设计方案 | draft | weichenhao | messaging | 2026-11-24 |
+| [D-20261130-1146-swarm-replay-stage](proposals/D-20261130-1146-swarm-replay-stage/design.md) | Swarm 回放舞台：按时间播放多智能体协作过程 | draft | Xiangju Zhu | observability | 2026-11-30 |
 | [SDD-0026](proposals/SDD-0026-trajectory-observability-web-ui/design.md) | 轨迹观测前端：单 Agent、Subagent 与 Team 多 Agent 轨迹 UI | draft | @alan_cheng | observability | 2026-09-15 |
 
 <a id="module-jiuwenswarm-channels-web-frontend-src-features-settings"></a>
